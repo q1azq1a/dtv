@@ -229,6 +229,8 @@ https://iptv.yang-1989.xyz/tw/9mczmu.m3u8
 https://iptv.yang-1989.xyz/tw/k7ng5n.m3u8
 #EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="https://iptv.yang-1989.xyz/logo/DAZN%202.webp" group-title="•台灣「Relay」",DAZN 2「Relay」
 https://iptv.yang-1989.xyz/tw/2sk532.m3u8
+#EXTINF:-1 tvg-id="壹新闻" tvg-name="壹新闻" tvg-logo="https://iptv.yang-1989.xyz/logo/壹新闻.webp" group-title="•台灣「Relay」",壹新闻「Relay」
+https://iptv.yang-1989.xyz/tw/pxaku8.m3u8
 #EXTINF:-1 tvg-id="年代新聞台" tvg-name="年代新聞台" tvg-logo="https://iptv.yang-1989.xyz/logo/年代新聞台.webp" group-title="•台灣「Relay」",年代新聞「Relay」
 https://iptv.yang-1989.xyz/tw/rvj4pj.m3u8
 #EXTINF:-1 tvg-id="中天新聞台" tvg-name="中天新聞台" tvg-logo="https://iptv.yang-1989.xyz/logo/中天新聞台.webp" group-title="•台灣「Relay」",中天新聞「Relay」
